@@ -35,6 +35,5 @@ The code of the manager can be divided into three sections: Public methods, logi
 All of the regular public methods (e.g. `get_setting`, `play_sfx`, etc) are easy to understand and are self-explanatory.
 
 Logic functions are functions that handle the logic of changing each aspect of the game. For example `logic_fullscreen` contains actually *how* Godot should change the window to fullscreen. These functions are later called in other components such as *WindowFullscreenBool* or *AudioSlider*.<br/>
-They're also used in the `apply_settings` function and `_apply_*_setting` utility functions.
 
 Local utility functions are mainly functions made to make the code easier to read and maintain.
