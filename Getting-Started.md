@@ -1,10 +1,10 @@
-# Quick Start
+## Quick Start
 In this guide, you'll see how you can use GGS to make a simple game setting menu and set it up properly so it saves the data and loads it upon game start.
 
 ## Before we begin...
 It's recommended to use an entirely new project to follow this guide. That way you can familiarize yourself with the project without any distractions.<br/>
 Do one of the following before continuing:
-* Create a new Godot project. Go to the asset library and add GSS to the project.
+* Create a new Godot project. Go to the asset library and add GGS to the project.
 * If you don't want to use the asset library, you can create an empty folder on your PC (on the desktop for example), make it a git directory, and then pull the repository to that folder.
 
 ## Setting up the Manager
@@ -90,4 +90,4 @@ Rename the first keybind setting to "Move Left" and rename the second one to "Mo
 
 Now run the scene and play around a bit. Close the game and rerun the scene. You can see that your settings are saved and loaded properly.
 
-This is how you can create a simple settings menu without really changing anything in the code. If you want more, however, such as creating your own settings, you should definitely check the code. Check the rest of the wiki for detailed info about how everything works and how you can make your own settings using the base components such as the *Arrow List*.
+This is how you can create a simple settings menu without really changing anything in the code. If you want more, however, such as creating your own settings, you should definitely check the code. Checkout [Creating Your Own Components](https://github.com/PunchablePlushie/godot_ggs/wiki/Creating-Your-Own-Components) for more info.
