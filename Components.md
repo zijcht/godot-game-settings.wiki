@@ -3,7 +3,7 @@ Suitable for cases where the setting can either be "on"/"active" or "off"/"inact
 * `"value"` should be a `boolean`.
 ___
 # Option List
-Creates a dropdown menu containing a list of items. Only one item can be selected and be active at a time. Useful for any setting that can be a variety of things, such as window scale, window resolution, graphics quality, food types in a certain roguelike, etc.
+Creates a dropdown menu containing a list of items. Only one item can be selected and be active at a time. Useful for any setting that can be a variety of things, such as window scale, window resolution, graphics quality, etc.
 * `"value"` should be a `number`.
 * `"value"` corresponds to the **index** of the items not their **IDs**.
 * The list items can be modified through the **"Items"** button at the top of the editor when this node is selected.
