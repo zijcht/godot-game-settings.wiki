@@ -16,7 +16,7 @@ The concept behind GGS is fairly simple. The user can create a list of settings,
 
 All settings are stored as JSON files. While in the editor, the JSON file is saved in the project directory at `addons/GGS/settings_data.json`. After the game is exported, however, the file is stored at `user://`. Learn more about the `user://` directory on the [Data Paths](https://docs.godotengine.org/en/stable/tutorials/io/data_paths.html#user-path-persistent-data) page of the Godot docs.
 ___
-# The Settings List
+# Settings List
 **The Settings List** is simply the list of all of the configurable aspects of your game. These can be traditional stuff like window size or controls, or they can be things unique to your own game.
 
 ## Adding a Setting
@@ -37,7 +37,7 @@ You might notice that every single aspect of the game has its own setting. So ev
 
 You can also guess that editing values and assigning scripts to all of these items might get quite cumbersome. Especially for settings that are similar or are of the same category (e.g. Audio and Control settings) as they use the same logic script and value structures. Fortunately, there are simple tools that can help you make that task much easier. More on them later.
 ___
-# The UI Components
+# UI Components
 There'd be no point in defining a settings list if your players couldn't interact with them, right? In this section, you'll learn how to choose suitable UI components based on each setting type and how to add said components to the scene tree.
 
 ## What Are Components?
@@ -63,7 +63,7 @@ Now, when the player interacts with the component, the logic script of the setti
 ## Complete the OptionsMenu.tscn
 In the demo project, you can find a scene called **"OptionsMenu.tscn"** located at `res://src/options_menu/OptionsMenu.tscn`. Open it and finish the menu by adding a suitable component for each setting. Don't forget to set the `Setting Index` of each component.
 ___
-# The Logic Scripts
+# Logic Scripts
 As mentioned previously, logic scripts are just regular scripts that are assigned to a setting and contain the "logic" of what happens when the game needs to apply the said setting. This can be through interaction with a UI component or at the start of the game when `ggsManager.gd` loads and applies all settings.
 
 ## Assigning a Script
@@ -111,7 +111,7 @@ extends Node
 func main(value: Dictionary) -> void:
    pass
 ```
-Or you can simply remove those settings from the list altogether. The purpose of this guide is to familiarize you with GGS after all not to test your GDScript knowledge :D
+Or you can simply remove those settings from the list altogether.
 
 ## Copying and Pasting Scripts
 Assigning scripts to settings can get quite annoying especially if they all use the same script such as the control settings. To remedy this, you can right-click on the **"Edit Script"** button and copy a script path. Then you can just assign the copied script to other settings by right-clicking on their **"Edit Script"** button and pasting the script path.
