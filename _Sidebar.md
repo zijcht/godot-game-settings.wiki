@@ -1,3 +1,6 @@
+
+<p align="center"><img src="https://i.imgur.com/aOIyWU5.png?2"></p>
+
 <p align="center"><strong>Wiki Entries</strong></p>
 
 ___
