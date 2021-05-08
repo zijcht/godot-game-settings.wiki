@@ -1,6 +1,6 @@
 # How to Use GGS
 In this guide, you'll learn most of the things you need to know to use GGS effectively. For this guide, I recommend you download the <<<GGS Demo project>>> and follow along.
-Should you encounter any errors during this guide, you can check out the <<<troubleshoot page>>> to help you with resolving your issue.
+Should you encounter any errors during this guide, you can check out the [Troubleshoot page](https://github.com/PunchablePlushie/godot_ggs/wiki/Troubleshoot) to help you with resolving your issue.
 ___
 # Installing GGS
 Open the base version of the demo project and install GGS through the asset library. Alternatively, you can download the plugin from this page and manually add the `addon/GGS` folder to the base demo project.
@@ -48,7 +48,7 @@ Click on the *"Add Component"* button on the toolbar. You can see that there are
 
 For example, the "Fullscreen/Window Mode" setting in games is usually either "On" or "Off", AKA either `True` or `False`. This means any component that allows the player to easily switch between these two states is the most suitable one for it. So for our "Fullscreen" setting we can either use a *Boolean* component or an *Option List/Arrow List* component with only two list items.
 
-You can learn more about each component on the <<<Components>>> page. Feel free to go through each component and familiarize yourself with the types of values they're compatible with.
+You can learn more about each component on the [Components page](https://github.com/PunchablePlushie/godot_ggs/wiki/Components). Feel free to go through each component and familiarize yourself with the types of values they're compatible with.
 
 ## Adding Components to the Scene
 Adding a component to the scene tree is really similar to how you add nodes in the Godot. Simply select a node, and add the component that you want through the **"Add Component"** menu. You will see that the component will be added as a child of the node that you had selected before.
@@ -87,8 +87,10 @@ GGS comes with a few default logic scripts to help speed up the process of makin
 * Audio volume, both for slider components and for arrow lists
 * Keyboard and Gamepad controls
 
+You can find these scripts at `res://addons/GGS/logic/`.
+
 ## Assign the Rest of the Scripts
-Go ahead and assign proper scripts to other settings. To make things easier, you can copy the logic scripts in the GGS addon folder to the folder located at `res://src/setting_logic/`. Then change the default script path in the GGS settings to `res://src/setting_logic/`.
+Go ahead and assign the correct scripts to other settings. To make things easier, you can copy the logic scripts in the GGS addon folder to the folder located at `res://src/setting_logic/`. Then change the default script path in the GGS settings to `res://src/setting_logic/`.
 
 Some of the settings may not have logic scripts by default (such as audio mute ones). You can create these yourself. For example, the script for muting the audio of a specific bus would look something like this:
 ```gdscript
@@ -147,15 +149,17 @@ ___
 # Test the Demo
 You can go ahead and press F5 to launch the main scene of the project (which is **"Main.tscn"**). Press ESC and see if you can change the settings. Close the game, reopen it, and see if your changes persist through different sessions.
 
-You can check out the <<<troubleshoot page>>> if you're having trouble.
+Also feel free to check out the finished version of the demo if you want to compare things.
+
+You can check out the [Troubleshoot page](https://github.com/PunchablePlushie/godot_ggs/wiki/Troubleshoot) if you're having trouble.
 ___
 # Export the Game
-There wouldn't be any point to all of this if the settings didn't work that well after the game was exported, right? *I'm looking at you, v1.0 and v1.1.*
+There wouldn't be any point to all of this if the settings didn't work that well after the game was exported.
 
 In order to make sure that everything works fine after exporting the game, you have to remember a few things. When exporting the game:
 * You must make sure JSON files are exported with the game. To do so, select the **"Resources"** tab in the Export window and add `*.json` to the **"Filters to export non-resource files/folders"**.
 * The `settings_data.json` must still be present at `addons/GGS/`.
-* The first time the game is launched, the setting values will be equal to what they were at the time of exporting the game. So make sure you reset the values to default before exporting the game. You can easily do this using the <<<Reset>> component. Alternatively, you can keep a copy of the `settings_data.json` that contains the proper starting values and simply replace the old data with the copy when you're about to export the game.
+* The first time the game is launched, the setting values will be equal to what they were at the time of exporting the game. So make sure you reset the values to default before exporting the game. You can easily do this using the [Reset Component](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#reset-button). Alternatively, you can keep a copy of the `settings_data.json` that contains the proper starting values and simply replace the old data with the copy when you're about to export the game.
 * And finally, you must make sure the game is **NOT** exported with debug. When you click on the **"Export Project"**, uncheck the **"Export With Debug"** option at the bottom-left side of the popup window.
 ___
 # Congratulations!
