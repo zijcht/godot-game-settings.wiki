@@ -31,13 +31,15 @@ A text field that only accepts numbers. The number should be in the range.
 * `"value"` should be a `number` (float).
 * The range can be set using the related properties in the inspector.
 ___
-# Keybind Components (Keyboard and Gamepad)
-A button that can be used to change keyboard or gamepad keybinds.
-* `"value"` should be a `number` (int) and it should be a valid `scancode` or `button_index`.
-* You can find the `scancode` of a particular keyboard key by pressing "F1" in the editor and searching "KEY_*".
-* You can find the `button_index` of a particular gamepad button by pressing "F1" in the editor and searching "JOY_*".
+# Keybind Components
+A button that can be used to change keyboard, mouse, and gamepad keybinds.
+* `"value"` should be a `number` (int) and it should be a valid `scancode` (keyboard) or `button_index`(mouse and gamepad).
+* You can find the `scancode` of a particular keyboard key by pressing "F1" in the editor and searching `KEY_*` (e.g. *KEY_SPACE*, *KEY_D*).
+* You can find the `button_index` of a particular mouse button by pressing "F1" in the editor and searching `BUTTON_*` (e.g. *BUTTON_LEFT*, *BUTTON_WHEEL_UP*).
+* You can find the `button_index` of a particular gamepad button by pressing "F1" in the editor and searching `JOY_*` (e.g. *JOY_DPAD_RIGHT*, *JOY_XBOX_X*).
 * Assigning an `animated_texture` to the `texture` will use the frames of that texture to show glyph icons instead of plain text. See the `ggsKeybindGp` component for an example. This works for both keyboard and gamepad components.
-* The `animated_texture` should be local-to-scene otherwise it'll be shared among all instances of the component. If local-to-scene did not fix the issue, you can right-click on the texture of each individual instance and select "Make Unique".
+* Note that the frame index should correspond to the scancode/button index of that key/button. For example, the image for the Xbox (X) button should be on frame number `2`, as the button index of the (X) button is `2`. Additionally, all of the frames should have the same canvas size.
+* The `animated_texture` should be local-to-scene otherwise it'll be shared among all of the instances of the component. If local-to-scene did not fix the issue, you can right-click on the texture of each individual instance and select "Make Unique".
 
 ___
 # Reset Button
