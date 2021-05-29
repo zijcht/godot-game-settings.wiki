@@ -20,6 +20,6 @@ ___
   * [Slider](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#slider)
   * [Text Field](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#text-field)
   * [Number Field](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#number-field)
-  * [Keybind](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#keybind-components-keyboard-and-gamepad)
+  * [Keybind](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#keybind-components)
   * [Reset Button](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#reset-button)
 * [Troubleshoot](https://github.com/PunchablePlushie/godot_ggs/wiki/Troubleshoot)
