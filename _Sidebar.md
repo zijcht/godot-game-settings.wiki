@@ -23,4 +23,4 @@ ___
   * [Keybind](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#keybind-components)
   * [Reset Button](https://github.com/PunchablePlushie/godot_ggs/wiki/Components#reset-button)
 * [Troubleshoot](https://github.com/PunchablePlushie/godot_ggs/wiki/Troubleshoot)
-* [Changelog] (https://github.com/PunchablePlushie/godot_ggs/wiki/Changelog)
+* [Changelog](https://github.com/PunchablePlushie/godot_ggs/wiki/Changelog)
