@@ -1,3 +1,6 @@
+## 2.3.0
+* GGS now supports analog stick inputs. So ggsKeybindGp components can now detect analog stick inputs (InputJoypadMotion) from the player.
+
 ## 2.2.1
 * Fixed an issue where the name of the class `Utils` would conflict with the classes that are named the same in other plugins.
 
