@@ -37,8 +37,9 @@ A button that can be used to change keyboard, mouse, and gamepad keybinds.
 * You can find the `scancode` of a particular keyboard key by pressing "F1" in the editor and searching `KEY_*` (e.g. *KEY_SPACE*, *KEY_D*).
 * You can find the `button_index` of a particular mouse button by pressing "F1" in the editor and searching `BUTTON_*` (e.g. *BUTTON_LEFT*, *BUTTON_WHEEL_UP*).
 * You can find the `button_index` of a particular gamepad button by pressing "F1" in the editor and searching `JOY_*` (e.g. *JOY_DPAD_RIGHT*, *JOY_XBOX_X*).
+* You can find the possible values for `axis` by pressing "F1" in the editor and searching `JOY_AXIS_*` (e.g. *JOY_AXIS_0, *JOY_AXIS_2*).
 * Assigning an `animated_texture` to the `texture` will use the frames of that texture to show glyph icons instead of plain text. See the `ggsKeybindGp` component for an example. This works for both keyboard and gamepad components.
-* Note that the frame index should correspond to the scancode/button index of that key/button. For example, the image for the Xbox (X) button should be on frame number `2`, as the button index of the (X) button is `2`. Additionally, all of the frames should have the same canvas size.
+* Note that the frame index should correspond to the scancode/button index of that key/button. For example, the image for the Xbox (X) button should be on frame number `2`, as the button index of the (X) button is `2`. Additionally, all of the frames should have the same canvas size. Frames 22+ are used for analog stick icons.
 * The `animated_texture` should be local-to-scene otherwise it'll be shared among all of the instances of the component. If local-to-scene did not fix the issue, you can right-click on the texture of each individual instance and select "Make Unique".
 
 ___
