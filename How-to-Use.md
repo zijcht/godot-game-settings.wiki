@@ -1,5 +1,5 @@
 # How to Use GGS
-In this guide, you'll learn most of the things you need to know to use GGS effectively. For this guide, I recommend you download the [GGS Demo](https://github.com/PunchablePlushie/GGS-Demo) and follow along.
+In this guide, you'll learn most of the things you need to know to use GGS effectively.
 Should you encounter any errors during this guide, you can check out the [Troubleshoot page](https://github.com/PunchablePlushie/godot_ggs/wiki/Troubleshoot) to help you with resolving your issue.
 ___
 # Installing GGS
