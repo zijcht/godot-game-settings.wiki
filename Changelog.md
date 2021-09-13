@@ -1,4 +1,6 @@
 # 2.x Updates
+## 2.3.1
+* Fixed an issue where the would not unpause in the proper way when the keybind confirm dialog times out.
 
 ## 2.3.0
 * GGS now supports analog stick inputs. So ggsKeybindGp components can now detect analog stick inputs (InputJoypadMotion) from the player.
