@@ -1,8 +1,8 @@
 * [Home](https://github.com/PunchablePlushie/godot-game-settings/wiki)
-* Getting Started
-* Custom Settings
-* Custom Components
-* Settings
-* Components
-* Troubleshoot
-* Changelog
+* [Getting Started](https://github.com/PunchablePlushie/godot-game-settings/wiki/Getting-Started)
+* [Custom Settings](https://github.com/PunchablePlushie/godot-game-settings/wiki/Custom-Settings)
+* [Custom Components](https://github.com/PunchablePlushie/godot-game-settings/wiki/Custom-Components)
+* [Settings](https://github.com/PunchablePlushie/godot-game-settings/wiki/Settings)
+* [Components](https://github.com/PunchablePlushie/godot-game-settings/wiki/Components)
+* [Troubleshoot](https://github.com/PunchablePlushie/godot-game-settings/wiki/TroubleShoot)
+* [Changelog](https://github.com/PunchablePlushie/godot-game-settings/wiki/Changelog)
