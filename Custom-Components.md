@@ -4,7 +4,7 @@ When the user interacts with the component (in our example, toggles the button),
 
 # Creating the Component Files
 All components are located in your components directory (default: `game_settings/components`). 
-1. Create a new folder in this directory and give it an appropriate name.
+1. Create a new folder in this directory and give it an appropriate name. You can tell GGS to ignore the folder if you start the name with an underscore (e.g. `_ignore_this`).
 2. Create a new text file named `component.cfg` in the folder. This file contains information regarding the component, namely its name and icon. It should look something like this:
 ```ini
 [component]
