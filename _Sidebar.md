@@ -18,6 +18,7 @@
   * [SpinBox](https://github.com/PunchablePlushie/godot-game-settings/wiki/SpinBox)
   * [Text Field](https://github.com/PunchablePlushie/godot-game-settings/wiki/Text-Field)
   * [Input Button](https://github.com/PunchablePlushie/godot-game-settings/wiki/Input-Button)
+  * [Input Confirm Window](https://github.com/PunchablePlushie/godot-game-settings/wiki/Input-Confirm-Window)
   * [Apply Button](https://github.com/PunchablePlushie/godot-game-settings/wiki/Apply-Button)
   * [Reset Button](https://github.com/PunchablePlushie/godot-game-settings/wiki/Reset-Button)
 * [Troubleshoot](https://github.com/PunchablePlushie/godot-game-settings/wiki/TroubleShoot)
