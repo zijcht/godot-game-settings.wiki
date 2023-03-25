@@ -1,3 +1,10 @@
+# Input Button doesn't Show the Correct Gamepad Icon/Text
+The input button component shows the icon/text that corresponds to the currently connected gamepad device (i.e. Xbox, PlayStation, Switch, etc.). When no device is connected, it uses "other" labels and icons.
+
+For labels, you can view/edit them in `ggsInputHelper.gd`/`gamepad_labels["other"]`.
+
+For icons, you can set the `other_*` properties of the `ggsGPIconDB` that you've assigned to the button.
+
 # Custom Setting not Showing Up in the New Setting Window
 Make sure your script is a `@tool` script and extends `ggsSetting`. If you don't plan to give your setting a name, call `super()` in its `_init()` method so it grabs the default values from the base `ggsSetting` class. Lastly, make sure you reload the list when New Setting Window is open. The reload button is located to the right of the search field.
 It's also recommended to reload the list whenever you change the code of a setting.
