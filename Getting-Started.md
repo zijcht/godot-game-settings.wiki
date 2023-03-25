@@ -53,3 +53,8 @@ Each component can only handle a specific type of data. An **Arrow List** for ex
 It is possible to use certain components with multiple types. For instance, you can use an **Arrow List** for a setting that accepts boolean values if you configure the arrow list to have only 2 items: The first one being the "false" or "disabled" option and the second one being the "true" or "enabled" option.
 
 You can create your own custom UI components. Visit [Custom Components](https://github.com/PunchablePlushie/godot-game-settings/wiki/Custom-Components) for more information.
+
+# Conclusion
+That's all you need to know to use GGS. Other options or features are self-explanatory or have tooltips that you can read. If you were ever unclear about how to use a specific predefined setting or component, check their individual documentation page. Check the [Troubleshoot](https://github.com/PunchablePlushie/godot-game-settings/wiki/TroubleShoot) page for a list of common issues that you may encounter and potential solutions for them.
+
+Feel free to open an issue if you need further assistance with the plugin, encountered a bug, or would like some additional features.
