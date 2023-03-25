@@ -1,3 +1,8 @@
+# Custom Setting not Showing Up in the New Setting Window
+Make sure your script is a `@tool` script and extends `ggsSetting`. If you don't plan to give your setting a name, call `super()` in its `_init()` method so it grabs the default values from the base `ggsSetting` class. Lastly, make sure you reload the list when New Setting Window is open. The reload button is located to the right of the search field.
+It's also recommended to reload the list whenever you change the code of a setting.
+
+
 # UI Component Error
 ```
 Invalid type in function <some_function> in base <some_class>. Cannot convert argument 1 from Nil to <some_type>.
