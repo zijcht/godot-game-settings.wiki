@@ -1,7 +1,8 @@
 # Plugin Data in Use / Safe Save Error
 ```
-Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch
-to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus.
+If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes
+it work, but increases the risk of file corruption in a crash.
 ```
 Sometimes when exporting the project, Godot might give the above error multiple times during the export process. Unfortunately, I'm unclear on what the source of it is exactly. This seems to be especially prevalent in Windows. If you encountered this during the export process:
 1. Restart the project and try again. Consider exporting the game before doing anything else in the project.
