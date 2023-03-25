@@ -1,3 +1,19 @@
+# UI Component Error
+```
+Invalid type in function <some_function> in base <some_class>. Cannot convert argument 1 from Nil to <some_type>.
+```
+If you get the above error or something similar in nature, consider checking the `setting` property of all of your instantiated UI components. GGS doesn't automatically take care of deleted setting resources. It just resets their script to the base `ggs_setting.gd` script. Both `current` and `default` properties of the base `ggsSetting` are `null`. So:
+1. Make sure all of the instantiated UI components have a valid setting that's not a `[Deleted Setting]`.
+
+
+# Setting Properties are not Editable
+It's not clear why this exactly happens. But if it happens try:
+1. Select a setting in another category.
+2. Restart the plugin.
+3. Restart the editor.
+
+If #1 one doesn't fix the issue, #2 should fix it 99% of the times.
+
 # Plugin Data in Use / Safe Save Error
 ```
 Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus.
