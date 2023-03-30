@@ -4,6 +4,8 @@ This guide will show you how to get started with GGS and create a setting menu w
 * You can install the plugin through the Asset Library inside the editor.
 * You can also pull the repository with Git, or download the `main` branch directly with something like [DownGit](https://minhaskamal.github.io/DownGit/#/home).
 
+> Note: The plugin may not work when first installed. Follow [this](https://github.com/PunchablePlushie/godot-game-settings/wiki/Troubleshoot#i-cant-add-categories-or-generally-use-the-plugin-after-installation) troubleshoot guide to fix it if you encountered the issue.
+
 # GGS Editor
 When enabled, GGS adds a bottom panel editor to Godot named "Game Settings". The editor is divided into 3 panels:
 * The category panel on the left.
