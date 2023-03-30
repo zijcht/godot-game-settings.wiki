@@ -1,3 +1,19 @@
+# I Can't Add Categories or Generally Use the Plugin After Installation
+When you first install the plugin, Godot might output the following error:
+```
+Parse Error: Identifier "GGS" not declared in the current scope.
+```
+This means that the GGS singleton doesn't exist. When the plugin is first added, Godot tries to parse the scripts and since the singleton doesn't exist at that point (since the plugin is not enabled yet), it'll throw that error. The plugin will not function properly even after you add the singleton to the project. To fix it:
+1. Make sure the singleton is added in the autoload list (Project Settings → Autoload) and it's enabled.
+2. Reload the project.
+
+Note that the plugin adds the singleton automatically when enabled. If for some reason it doesn't, you can find the script at the following path:
+```
+res://addons/ggs/classes/ggs_globals.gd
+```
+Simply add that script to the autoload list, **name it GGS**, and reload the project.
+
+
 # Input Button doesn't Show the Correct Gamepad Icon/Text
 The input button component shows the icon/text that corresponds to the currently connected gamepad device (i.e. Xbox, PlayStation, Switch, etc.). When no device is connected, it uses "other" labels and icons.
 
