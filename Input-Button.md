@@ -7,10 +7,10 @@ Note that when set to gamepad mode, the button shows text/icon that corresponds 
 \* [Input Keywords](https://github.com/PunchablePlushie/godot-game-settings/wiki/Input-Setting#Input-Keywords) only.
 
 ## Properties
-* ICW - *NodePath* : The path to the **Input Confirm Window*. Required.
+* ICW - *NodePath* : The path to the **Input Confirm Window**. Required.
 * type - *int (enum)* : Input type that this component handles. Must match the *type* of the assigned input setting.
 * accept_mouse - *bool* : If true, the target Input Confirm Window will accept mouse events.
-* accept_modifiers - *bool* : If true, the target Input Confirm Window will events with modifiers.
+* accept_modifiers - *bool* : If true, the target Input Confirm Window will accept events with modifiers.
 * use_icons - *bool* : If true, and if `type` is `Gamepad`, the button displays icons instead of text.
 * icon_db - *ggsGPIconDB* : The source for the gamepad icons.
 
