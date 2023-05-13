@@ -1,3 +1,6 @@
+# 3.0.1
+* Centering the window (part of the fullscreen toggle process) now works properly on setups with multiple displays.
+
 # 3.0.0
 GGS has been completely reworked so it can provide a much better experience for the users. The new version is compatible with Godot 4 only.
 
