@@ -33,10 +33,10 @@ Examples: `shift,d`, `ctrl,alt,rmb`, `alt,f4`
 ### Gamepad
 | Button        | Keyword | Button     | Keyword | Button         | Keyword        | Button | Keyword | Button   | Keyword | Button | Keyword |
 | ------        | -----   | ------     | ------  | ------         | ------         | ------ | ------  | ------   | ------  | ------ | ------  |
-| Bottom Button | bot     | DPad Right | dright  | Left Stick     | left_stick     | Back   | back    | Paddle 1 | pad1    | Touch  | touch   |
-| Right Button  | right   | DPad Left  | dleft   | Right Stick    | right_stick    | Guide  | guide   | Paddle 2 | pad2    |
-| Top Button    | top     | DPad Up    | dup     | Left Shoulder  | left_shoulder  | Start  | start   | Paddle 3 | pad3    |
-| Left Button   | left    | DPad Down  | ddown   | Right Shoulder | right_shoulder | Misc   | misc    | Paddle 4 | pad4    |
+| Bottom Button | bbot     | DPad Right | dright  | Left Stick     | left_stick     | Back   | back    | Paddle 1 | pad1    | Touch  | touch   |
+| Right Button  | bright   | DPad Left  | dleft   | Right Stick    | right_stick    | Guide  | guide   | Paddle 2 | pad2    |
+| Top Button    | btop     | DPad Up    | dup     | Left Shoulder  | left_shoulder  | Start  | start   | Paddle 3 | pad3    |
+| Left Button   | bleft    | DPad Down  | ddown   | Right Shoulder | right_shoulder | Misc   | misc    | Paddle 4 | pad4    |
 
 | Left Stick | Keyword  |  Right Stick | Keyword  | Triggers | Keyword       |
 | ------     | ------   | ------       | ------   | ------   | ------        |
