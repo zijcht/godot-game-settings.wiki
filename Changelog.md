@@ -1,3 +1,7 @@
+# 3.0.2
+* Fixed an issue where the game would crash if the user attempted to rebind input using mice with more than five keys.
+* Fixed an issue where rebinding left and right arrow keys would rebind to the gamepad left button and right button instead.
+
 # 3.0.1
 * Centering the window (part of the fullscreen toggle process) now works properly on setups with multiple displays.
 
