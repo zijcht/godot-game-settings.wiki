@@ -21,7 +21,7 @@ Keyboard keywords are pretty self-explanatory. For example, `d` corresponds to t
 | Misc 2 | mb2 |
 
 ### Modifiers
-Keyboard and mouse inputs can accept modifiers. To add a modifier, write a modifier keyboard before the main keyword followed by a comma. Do **not** add a space after the comma.
+Keyboard and mouse inputs can accept modifiers. To add a modifier, write a modifier keyword before the main keyword followed by a comma. Do **not** add a space after the comma.
 
 Examples: `shift,d`, `ctrl,alt,rmb`, `alt,f4`
 | Modifier| Keyword |
