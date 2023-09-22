@@ -1,3 +1,6 @@
+# 3.0.3
+* Fixed category selection bug in Godot 4.1
+
 # 3.0.2
 * Fixed an issue where the game would crash if the user attempted to rebind input using mice with more than five keys.
 * Fixed an issue where rebinding left and right arrow keys would rebind to the gamepad left button and right button instead.
