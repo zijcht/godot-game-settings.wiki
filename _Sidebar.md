@@ -1,5 +1,3 @@
-<p align="center"><img src="https://i.postimg.cc/nrW7QhTt/Page-18.png"></p>
-
 **GGS - 3.2**
 
 * [Getting Started](./getting-started)
